@@ -1,62 +1,50 @@
 # SHANK — Tradução PT-BR
 
-Projeto comunitário e sem fins lucrativos dedicado à tradução de **SHANK** para Português Brasileiro (PT-BR).
+Projeto comunitário, independente e sem fins lucrativos para traduzir **SHANK** para Português Brasileiro (PT-BR).
 
-> **Status:** em desenvolvimento. A tradução ainda está em fase de validação; não considere este repositório uma versão final ou uma tradução completa do jogo.
+> **Status:** em desenvolvimento. A tradução ainda não está concluída nem validada integralmente dentro do jogo.
 
-## Objetivos
+## Objetivo e escopo
 
-- Traduzir para PT-BR os textos de interface e demais conteúdos textuais identificados como exibidos ao jogador.
-- Preservar identificadores internos, estruturas, requisitos, estatísticas e lógica do jogo.
-- Manter os arquivos originais intactos e documentar as alterações realizadas.
-- Validar a instalação e o comportamento dentro do jogo antes de publicar uma versão de distribuição.
+O objetivo é traduzir exclusivamente o conteúdo textual que o jogador consegue visualizar durante a experiência de jogo, com foco em:
 
-## Estado atual
+- **Menus e interface visível** — opções, comandos, mensagens e textos apresentados na tela.
+- **Legendas** — falas e diálogos exibidos como texto durante o jogo.
 
-O trabalho está organizado por etapas de auditoria, catalogação, tradução e validação.
+Não faz parte do escopo traduzir código, lógica, identificadores internos, dados técnicos ou conteúdo que não seja apresentado ao jogador.
 
-Na etapa de preparação 5.10, foram selecionadas três alterações de nomes em `data/unlocks.lua` para um teste controlado:
+## Regra para o repositório
 
-| Texto original | Tradução proposta |
-|---|---|
-| Shotgun | Escopeta |
-| Grenades | Granadas |
-| Shanks | Facas |
+**Este repositório não armazenará arquivos oficiais do jogo nem arquivos executáveis.**
 
-Essas alterações ainda dependem de validação comparativa, instalação controlada e teste in-game. Os arquivos GFX analisados até o momento são referências e **não fazem parte do pacote de instalação** enquanto não forem efetivamente editados e recompilados.
+Não serão publicados:
+- executáveis, bibliotecas ou binários do jogo;
+- cópias de arquivos originais ou proprietários do SHANK;
+- instaladores ou programas executáveis de terceiros;
+- recursos originais do jogo, como imagens, áudio, vídeos ou fontes.
 
-Consulte [STATUS.md](docs/STATUS.md) para o estado e as limitações conhecidos.
+O repositório será utilizado para documentação do projeto e, quando apropriado, conteúdo textual de tradução produzido pela iniciativa, sem redistribuir os arquivos originais do jogo.
 
-## Princípios do projeto
+## Princípios
 
-1. **Preservação:** não sobrescrever nem distribuir arquivos originais do jogo.
-2. **Rastreabilidade:** registrar arquivos modificados, hashes, procedimentos e resultados de testes.
-3. **Escopo mínimo:** alterar somente textos confirmados como apropriados para tradução.
-4. **Segurança:** não executar instaladores ou restauradores sem validação prévia.
-5. **Transparência:** distinguir evidência confirmada, hipótese e item ainda não testado.
+1. **Foco no jogador:** traduzir somente textos visíveis em menus, interface e legendas.
+2. **Fidelidade:** preservar o sentido, o contexto, o tom e a intenção dos textos originais.
+3. **Integridade:** não alterar lógica, código ou identificadores internos como parte da tradução.
+4. **Rastreabilidade:** documentar decisões, revisões e resultados de validação.
+5. **Transparência:** identificar claramente o que foi traduzido, revisado e testado dentro do jogo.
 
-## Estrutura prevista
+## Estado do projeto
 
-- `docs/` — documentação, auditorias resumidas e instruções.
-- `releases/` — informações e notas de versões publicadas, quando houver.
-- `README.md` — apresentação e estado geral do projeto.
+O trabalho está em fase de auditoria, identificação de textos visíveis, tradução e validação. Consulte [docs/STATUS.md](docs/STATUS.md) para acompanhar o andamento.
 
-A estrutura poderá evoluir conforme a tradução for validada.
-
-## Instalação e distribuição
-
-Ainda não há pacote final de instalação publicado neste repositório. Não instale arquivos de etapas intermediárias como se fossem uma versão estável.
-
-Quando houver uma versão validada, esta página será atualizada com instruções, requisitos, arquivos disponibilizados e procedimento de restauração.
+Nenhuma versão final foi publicada. Menções a traduções candidatas ou resultados de auditoria não significam que o texto já esteja validado in-game.
 
 ## Créditos
 
 Projeto conduzido por **TI0CL (Cristiano Lima)**, com apoio de ferramentas de análise e tradução.
 
-Contribuições, correções e relatos de teste poderão ser documentados conforme o projeto avançar.
-
 ## Aviso
 
-**SHANK** e seus elementos relacionados pertencem aos respectivos titulares de direitos. Este projeto é uma iniciativa comunitária, independente e sem fins lucrativos. Não é afiliado, endossado ou patrocinado pelos desenvolvedores ou distribuidores do jogo.
+**SHANK** e seus elementos relacionados pertencem aos respectivos titulares de direitos. Este é um projeto comunitário independente, sem fins lucrativos, não afiliado, endossado ou patrocinado pelos desenvolvedores ou distribuidores do jogo.
 
-Este repositório deve conter documentação e arquivos de tradução produzidos pelo projeto, não cópias integrais de arquivos proprietários do jogo. A utilização da tradução pressupõe que o usuário possua uma cópia legítima do jogo.
+O usuário deve possuir uma cópia legítima do jogo para utilizar qualquer conteúdo de tradução que venha a ser disponibilizado.
