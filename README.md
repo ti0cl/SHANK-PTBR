@@ -1,5 +1,8 @@
 # SHANK — Tradução PT-BR
 
+![SHANK-PTBR](shank1_traducao_ptbr.png)
+
+
 Projeto comunitário, independente e sem fins lucrativos para traduzir **SHANK** para Português Brasileiro (PT-BR).
 
 > **Status:** em desenvolvimento. A tradução ainda não está concluída nem validada integralmente dentro do jogo.
