@@ -1,59 +1,68 @@
 # Estado do projeto SHANK PT-BR
 
 **Última atualização:** 2026-12-05  
-**Estado geral:** em desenvolvimento — sem versão final publicada.
+**Estado geral:** em desenvolvimento — nenhuma versão final publicada.
 
-## Escopo validado até aqui
+## Escopo
 
-A auditoria do projeto identificou arquivos de texto e recursos de interface que podem conter conteúdo exibido ao jogador. A presença de uma string em um arquivo exportado ou em um GFX, isoladamente, não comprova que ela seja apresentada durante o jogo.
+O projeto tem como finalidade traduzir somente os textos que o jogador consegue visualizar:
+
+- menus e interface;
+- opções, comandos e mensagens exibidas na tela;
+- legendas de falas e diálogos.
+
+Não serão traduzidos código, lógica, identificadores internos ou dados técnicos que não sejam apresentados ao jogador.
+
+## Regras de publicação
+
+Este repositório não receberá arquivos oficiais do jogo nem executáveis.
+
+Não publicar:
+- executáveis, bibliotecas ou binários;
+- cópias de arquivos originais/proprietários do jogo;
+- instaladores ou ferramentas executáveis;
+- imagens, áudio, vídeos ou fontes originais do jogo.
+
+O conteúdo público ficará restrito à documentação e ao material textual de tradução produzido pelo projeto, sem redistribuir arquivos originais do SHANK.
+
+## Andamento da auditoria
 
 O catálogo mestre da etapa 5.8 reuniu 99 candidatos:
 - Grupo A: 5 candidatos prioritários.
 - Grupo B: 94 candidatos adiados.
 - Grupo C: nenhum candidato.
 
-Os 94 testes manuais inicialmente considerados foram cancelados como requisito obrigatório por serem impraticáveis. Permanecem apenas como itens opcionais/arquivados, não como bloqueio para o projeto.
+A presença de uma string em arquivo exportado ou recurso GFX não comprova, por si só, que ela seja apresentada ao jogador. A prioridade é confirmar o contexto visual e traduzir somente o conteúdo dentro do escopo.
 
-## Traduções candidatas da etapa 5.10
+Os 94 testes manuais inicialmente considerados foram cancelados como requisito obrigatório por serem impraticáveis. Permanecem como itens opcionais/arquivados, não como bloqueio para o projeto.
 
-As seguintes alterações foram preparadas no arquivo candidato `data/unlocks.lua`:
+## Preparação da etapa 5.10
 
-| Identificador | Original | Proposta PT-BR |
-|---|---|---|
-| `unlock_504_name_Shotgun` | Shotgun | Escopeta |
-| `unlock_111_name_Grenades` | Grenades | Granadas |
-| `unlock_110_name_Shanks` | Shanks | Facas |
+Foram preparadas três propostas de tradução para nomes que podem aparecer na interface:
 
-Katana e Uzi foram mantidos sem alteração nesta preparação.
+| Original | Proposta PT-BR |
+|---|---|
+| Shotgun | Escopeta |
+| Grenades | Granadas |
+| Shanks | Facas |
 
-**Importante:** essas traduções ainda não foram aprovadas por teste dentro do jogo. A comparação semântica final e a validação dos scripts de instalação/restauração da correção 5.10.1 precisam ser concluídas antes de qualquer instalação controlada.
+Essas propostas ainda dependem de validação dentro do jogo para confirmar contexto, apresentação e adequação. Elas são registros de trabalho, não uma versão publicada da tradução.
 
-## Arquivos GFX
+## Recursos gráficos
 
-Cinco arquivos GFX foram analisados como possíveis locais de texto, mas não foram editados nem recompilados. Os candidatos analisados são referências de auditoria e não devem ser incluídos no instalador atual.
+Cinco arquivos GFX foram analisados como possíveis locais de texto, mas não foram editados nem recompilados. A análise desses recursos não autoriza sua publicação ou redistribuição. Nenhum arquivo GFX ou recurso original será colocado neste repositório.
 
-A edição/recompilação com JPEXS FFDec ainda não foi validada para esses recursos.
+## Próximas atividades internas
 
-## Próximas ações previstas
+1. Concluir a validação técnica das propostas textuais.
+2. Confirmar no jogo quais textos são efetivamente visíveis em menus/interface.
+3. Identificar e traduzir as legendas de diálogos exibidas durante o jogo.
+4. Revisar consistência, contexto, acentuação e terminologia PT-BR.
+5. Registrar resultados de testes sem publicar arquivos oficiais ou executáveis.
 
-1. Concluir a correção e validação estática da etapa 5.10.1.
-2. Revisar os relatórios e scripts corrigidos antes de executar qualquer instalador.
-3. Com autorização e após as verificações, realizar instalação controlada somente de `data/unlocks.lua`.
-4. Testar inicialização, menus, exibição dos textos e estabilidade dentro do jogo.
-5. Preparar o pacote final somente após os testes e a validação de restauração.
+## Transparência
 
-## Integridade e preservação
-
-- O arquivo original do jogo deve permanecer preservado.
-- Não instalar os GFX analisados enquanto forem apenas referências sem alterações.
-- Não tratar relatórios de preparação como evidência de teste in-game.
-- Não divulgar pacote intermediário como tradução estável.
-
-## Histórico técnico de referência
-
-Hashes registrados durante a preparação da etapa 5.10:
-
-- Original esperado de `data/unlocks.lua`: `ecf6b68ce9e2c2511b45d2871fc94d7bb8957778d3758bd14478ca8751af44ab`
-- Candidato preparado: `81d39dc3ce39aaf5bedcd397cde5d4e7de245a6ced3ee0265ec2a9bd21967f7c`
-
-Esses hashes são referências históricas da etapa 5.10. Antes de qualquer operação, devem ser conferidos novamente contra os arquivos reais e os relatórios atualizados da etapa 5.10.1.
+- Preparação não equivale a tradução concluída.
+- Uma string encontrada em arquivo não é automaticamente um texto visível.
+- Nenhuma proposta deve ser considerada aprovada sem validação contextual.
+- Não há versão final disponível neste momento.
