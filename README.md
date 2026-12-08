@@ -1,4 +1,4 @@
-# SHANK — Tradução PT-BR
+# SHANK - Tradução PT-BR
 
 ![SHANK-PTBR](shank1_traducao_ptbr.png)
 
@@ -11,8 +11,8 @@ Projeto comunitário, independente e sem fins lucrativos para traduzir **SHANK**
 
 O objetivo é traduzir exclusivamente o conteúdo textual que o jogador consegue visualizar durante a experiência de jogo, com foco em:
 
-- **Menus e interface visível** — opções, comandos, mensagens e textos apresentados na tela.
-- **Legendas** — falas e diálogos exibidos como texto durante o jogo.
+- **Menus e interface visível** - opções, comandos, mensagens e textos apresentados na tela.
+- **Legendas** - falas e diálogos exibidos como texto durante o jogo.
 
 Não faz parte do escopo traduzir código, lógica, identificadores internos, dados técnicos ou conteúdo que não seja apresentado ao jogador.
 
