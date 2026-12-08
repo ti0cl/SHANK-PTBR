@@ -28,6 +28,10 @@ Não serão publicados:
 
 O repositório será utilizado para documentação do projeto e, quando apropriado, conteúdo textual de tradução produzido pela iniciativa, sem redistribuir os arquivos originais do jogo.
 
+![SHANK-PTBR](docs/imagens/shank-menus-principal.jpg)
+
+Mais imagens na seção [Imagens](https://github.com/ti0cl/SHANK-PTBR/blob/main/docs/imagens).
+
 ## Princípios
 
 1. **Foco no jogador:** traduzir somente textos visíveis em menus, interface e legendas.
