@@ -1,9 +1,22 @@
-# SHANK - Tradução PT-BR
+<div align="center">
+
+# 🇧🇷 SHANK - Tradução PT-BR
+
+**Projeto independente e sem fins lucrativos para traduzir **SHANK** para Português Brasileiro (PT-BR).**
+
+![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
+![Idioma](https://img.shields.io/badge/idioma-Portugu%C3%AAs%20Brasileiro-28a745)
+![Jogo](https://img.shields.io/badge/jogo-SHANK-1686c0)
+
+</div>
 
 ![SHANK-PTBR](shank1_traducao_ptbr.png)
 
+## Progresso da tradução
 
-Projeto comunitário, independente e sem fins lucrativos para traduzir **SHANK** para Português Brasileiro (PT-BR).
+`███████████████░░░░░` **Tradução:** 78% dos 53 arquivos - em curso.
+
+`███████████████░░░░░` **Revisão:** 78% dos 53 arquivos.
 
 > **Status:** em desenvolvimento. A tradução ainda não está concluída nem validada integralmente dentro do jogo.
 
