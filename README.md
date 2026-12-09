@@ -59,8 +59,6 @@ Mais imagens na seção [Imagens](https://github.com/ti0cl/SHANK-PTBR/blob/main/
 
 O trabalho está em fase de auditoria, identificação de textos visíveis, tradução e validação. Consulte [docs/STATUS.md](docs/STATUS.md) para acompanhar o andamento.
 
-Nenhuma versão final foi publicada. Menções a traduções candidatas ou resultados de auditoria não significam que o texto já esteja validado in-game.
-
 ## Créditos
 
 Projeto conduzido por **TI0CL (Cristiano Lima)**, com apoio de ferramentas de análise e tradução.
