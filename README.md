@@ -14,9 +14,9 @@
 
 ## Progresso da tradução
 
-`███████████████░░░░░` **Tradução:** 78% dos 53 arquivos - em curso.
+`████████████████` **Tradução:** 10% dos 53 arquivos.
 
-`███████████████░░░░░` **Revisão:** 78% dos 53 arquivos.
+`████████████████` **Revisão:** 100% dos 53 arquivos.
 
 > **Status:** em desenvolvimento. A tradução ainda não está concluída nem validada integralmente dentro do jogo.
 
