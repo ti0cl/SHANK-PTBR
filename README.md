@@ -4,7 +4,7 @@
 
 **Projeto independente e sem fins lucrativos para traduzir **SHANK** para Português Brasileiro (PT-BR).**
 
-![Status](https://img.shields.io/badge/status-%20Finalizado-yellow)
+![Status](https://img.shields.io/badge/status-%20Finalizado-red)
 ![Idioma](https://img.shields.io/badge/idioma-Portugu%C3%AAs%20Brasileiro-28a745)
 ![Jogo](https://img.shields.io/badge/jogo-SHANK-1686c0)
 
