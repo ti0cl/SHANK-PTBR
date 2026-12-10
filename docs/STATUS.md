@@ -1,15 +1,14 @@
 # Estado do projeto SHANK PT-BR
 
-**Última atualização:** 2026-12-05  
-**Estado geral:** em desenvolvimento — nenhuma versão final publicada.
+**Última atualização:** 05/15/2026  
+**Estado geral:** finalizado. A versão 1.0.0 foi publicada.
 
 ## Escopo
 
-O projeto tem como finalidade traduzir somente os textos que o jogador consegue visualizar:
+O projeto teve como finalidade traduzir somente os textos que o jogador consegue visualizar:
 
 - menus e interface;
-- opções, comandos e mensagens exibidas na tela;
-- legendas de falas e diálogos.
+- opções, comandos e mensagens exibidas na tela.
 
 Não serão traduzidos código, lógica, identificadores internos ou dados técnicos que não sejam apresentados ao jogador.
 
@@ -19,9 +18,7 @@ Este repositório não receberá arquivos oficiais do jogo nem executáveis.
 
 Não publicar:
 - executáveis, bibliotecas ou binários;
-- cópias de arquivos originais/proprietários do jogo;
-- instaladores ou ferramentas executáveis;
-- imagens, áudio, vídeos ou fontes originais do jogo.
+- cópias de arquivos originais/proprietários do jogo.
 
 O conteúdo público ficará restrito à documentação e ao material textual de tradução produzido pelo projeto, sem redistribuir arquivos originais do SHANK.
 
@@ -44,7 +41,6 @@ Foram preparadas três propostas de tradução para nomes que podem aparecer na 
 |---|---|
 | Shotgun | Escopeta |
 | Grenades | Granadas |
-| Shanks | Facas |
 
 Essas propostas ainda dependem de validação dentro do jogo para confirmar contexto, apresentação e adequação. Elas são registros de trabalho, não uma versão publicada da tradução.
 
