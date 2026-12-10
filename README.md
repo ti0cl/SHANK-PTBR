@@ -57,7 +57,7 @@ Mais imagens na seção [Imagens](https://github.com/ti0cl/SHANK-PTBR/blob/main/
 
 ## Estado do projeto
 
-O trabalho está em fase de auditoria, identificação de textos visíveis, tradução e validação. Consulte [docs/STATUS.md](docs/STATUS.md) para acompanhar o andamento.
+O trabalho está finalizado e disponível para download na seção [SHANK-PTBR/releases](SHANK-PTBR/releases).
 
 ## Créditos
 
