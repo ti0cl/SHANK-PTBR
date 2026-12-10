@@ -57,7 +57,7 @@ Mais imagens na seção [Imagens](https://github.com/ti0cl/SHANK-PTBR/blob/main/
 
 ## Estado do projeto
 
-O trabalho está finalizado e disponível para download na seção [SHANK-PTBR](releases).
+O trabalho está finalizado e disponível para download na seção [releases](https://github.com/ti0cl/SHANK-PTBR/releases).
 
 ## Créditos
 
