@@ -47,6 +47,10 @@ O repositório será utilizado para documentação do projeto e, quando apropria
 
 Mais imagens na seção [Imagens](https://github.com/ti0cl/SHANK-PTBR/blob/main/docs/imagens).
 
+## Passo a passo para instalação
+
+O passo a passo está no texto do release. Veja imagens em [Instalação](https://github.com/ti0cl/SHANK-PTBR/tree/main/instalacao)
+
 ## Princípios
 
 1. **Foco no jogador:** traduzir somente textos visíveis em menus, interface e legendas.
